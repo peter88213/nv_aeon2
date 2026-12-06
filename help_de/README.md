@@ -45,12 +45,12 @@ Kopieren Sie sie einfach in das folgende Verzeichnis:
 
 ---
 
-**Hinweis**
-
-Der Ordner `<Benutzername>\AppData` ist verborgen, deshalb müssen Sie
-eventuell zuerst zu den *Explorer*-Einstellungen gehen und *Verborgene
-Dateien anzeigen* erlauben. Nachdem Sie die Benutzervorlage erfolgreich
-installiert haben, können Sie das wieder zurückstellen.
+> **Hinweis**
+> 
+> Der Ordner `<Benutzername>\AppData` ist verborgen, deshalb müssen Sie
+> eventuell zuerst zu den *Explorer*-Einstellungen gehen und *Verborgene
+> Dateien anzeigen* erlauben. Nachdem Sie die Benutzervorlage erfolgreich
+> installiert haben, können Sie das wieder zurückstellen.
 
 ---
 
