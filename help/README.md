@@ -7,7 +7,7 @@
 #  User guide
 
 This page refers to the latest
-[nv_aeon2](https://github.com/peter88213/nv_aeon2/) release. You can
+[nv_aeon2](../) release. You can
 open it with **Help \> Aeon 2 plugin help**.
 
 The plugin adds a **Timeline** entry to the *novelibre* **Tools** menu,

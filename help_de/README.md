@@ -1,4 +1,4 @@
-[Home](https://peter88213.github.io/novelibre-en/) > [nv_aeon2 plugin](../) > Benutzerhandbuch
+[Home](https://peter88213.github.io/novelibre-de/) > [nv_aeon2 Plugin](../) > Benutzerhandbuch
 
 ![external-link](../docs/img/external-link.png)[English](../help/)
 
@@ -8,16 +8,16 @@
 
 ---
 
-**Hinweis**
-
-Die deutsche Übersetzung des *nv_aeon2*-Benutzerhandbuchs ist noch in
-Arbeit. Im Zweifelsfall könnnen Sie von dieser Seite aus zur englischen
-Version des Benutzerhandbuchs wechseln (Link oben).
+> **Hinweis**
+>
+> Die deutsche Übersetzung des *nv_aeon2*-Benutzerhandbuchs ist noch in
+> Arbeit. Im Zweifelsfall könnnen Sie von dieser Seite aus zur englischen
+> Version des Benutzerhandbuchs wechseln (Link oben).
 
 ---
 
 Diese Seite gilt für die neueste Ausgabe von
-[nv_aeon2](https://github.com/peter88213/nv_aeon2/). Sie können sie mit
+[nv_aeon2](../). Sie können sie mit
 **Hilfe \> Aeon 2-Plugin Hilfe** öffnen.
 
 Das Plugin fügt dem *novelibre*-**Extras**-Menü den Eintrag **Aeon
