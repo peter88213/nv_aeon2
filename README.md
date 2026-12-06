@@ -97,12 +97,16 @@ Just copy it into
 
 `AppData\Local\Scribble Code\Aeon Timeline 2\CustomTemplates`.
 
+---
+
 > ** Hint**
 > 
 > The `<your user name>\AppData` folder is hidden, so you
 > might have to go to the *Explorer* settings first to
 > enable *Show hidden files*. Just disable this again after
 > successfully having installed the custom template.
+
+---
     
 The next time you start *Aeon Timeline 2*,
 the new template appears in the *Custom Templates* area.

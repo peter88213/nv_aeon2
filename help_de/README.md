@@ -85,11 +85,11 @@ Die Ereigniseigenschaft \"Mondphase\" setzt sich zusammen aus:
 
 ---
 
-**Anmerkung**
-
-Die Berechnung der Mondphase beruht auf einem überschlägigen Verfahren
-von John Conway. In ihrer derzeitigen Ausführung ist sie nur für das 20.
-und 21. Jahrhundert gültig.
+> **Anmerkung**
+> 
+> Die Berechnung der Mondphase beruht auf einem überschlägigen Verfahren
+> von John Conway. In ihrer derzeitigen Ausführung ist sie nur für das 20.
+> und 21. Jahrhundert gültig.
 
 ---
 
