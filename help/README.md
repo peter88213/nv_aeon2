@@ -1,6 +1,6 @@
-[Project homepage](https://github.com/peter88213/nv_aeon2) > User guide
+[Home](https://peter88213.github.io/novelibre-en/) > [nv_aeon2 plugin](../) > User guide
 
-![external-link](../img/external-link.png)[Deutsch](../help_de/)
+![external-link](../docs/img/external-link.png)[Deutsch](../help_de/)
 
 ------------------------------------------------------------------------
 
