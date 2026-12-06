@@ -99,7 +99,7 @@ Just copy it into
 
 ---
 
-> ** Hint**
+> **Hint**
 > 
 > The `<your user name>\AppData` folder is hidden, so you
 > might have to go to the *Explorer* settings first to
