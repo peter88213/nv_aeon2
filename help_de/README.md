@@ -83,7 +83,6 @@ Die Ereigniseigenschaft \"Mondphase\" setzt sich zusammen aus:
 -   der sichtbaren Form,
 -   dem beleuchteten Bruchteil.
 
----
 
 > **Anmerkung**
 > 
@@ -91,7 +90,6 @@ Die Ereigniseigenschaft \"Mondphase\" setzt sich zusammen aus:
 > von John Conway. In ihrer derzeitigen Ausführung ist sie nur für das 20.
 > und 21. Jahrhundert gültig.
 
----
 
 ### Extras \> Aeon Timeline 2 \> Aeon Timeline 2 öffnen
 

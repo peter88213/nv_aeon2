@@ -97,7 +97,6 @@ Just copy it into
 
 `AppData\Local\Scribble Code\Aeon Timeline 2\CustomTemplates`.
 
----
 
 > **Hint**
 > 
@@ -106,7 +105,6 @@ Just copy it into
 > enable *Show hidden files*. Just disable this again after
 > successfully having installed the custom template.
 
----
     
 The next time you start *Aeon Timeline 2*,
 the new template appears in the *Custom Templates* area.
